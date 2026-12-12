@@ -1,4 +1,4 @@
-# Free Clash | 12月11日|免费Singbox节点/V2ray节点/Clash节点/SSR节点订阅分享 更新时间 2026-12-11 17:04:30
+# Free Clash | 12月12日|免费Singbox节点/V2ray节点/Clash节点/SSR节点订阅分享 更新时间 2026-12-12 13:39:21
 
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：[点击跳转](https://lorenzazy7kenyon.github.io)
 
@@ -10,24 +10,24 @@
 
 ### 免费Clash节点订阅链接
 
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261211-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261211-free-node.yaml)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261211-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261211-free-node.yaml)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261211-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261211-free-node.yaml)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261211-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261211-free-node.yaml)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261211-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261211-free-node.yaml)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261212-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261212-free-node.yaml)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261212-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261212-free-node.yaml)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261212-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261212-free-node.yaml)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261212-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261212-free-node.yaml)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261212-free-node.yaml](https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261212-free-node.yaml)
 
 ### 免费V2ray节点订阅链接
 
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261211-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261211-free-node.txt)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261211-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261211-free-node.txt)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261211-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261211-free-node.txt)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261211-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261211-free-node.txt)
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261211-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261211-free-node.txt)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261212-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/0-20261212-free-node.txt)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261212-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/1-20261212-free-node.txt)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261212-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/2-20261212-free-node.txt)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261212-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/3-20261212-free-node.txt)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261212-free-node.txt](https://lorenzazy7kenyon.github.io/uploads/2026/12/4-20261212-free-node.txt)
 
 ### 免费Sing-box节点订阅链接
 
-- [https://lorenzazy7kenyon.github.io/uploads/2026/12/20261211-free-node.json](https://lorenzazy7kenyon.github.io/uploads/2026/12/20261211-free-node.json)
+- [https://lorenzazy7kenyon.github.io/uploads/2026/12/20261212-free-node.json](https://lorenzazy7kenyon.github.io/uploads/2026/12/20261212-free-node.json)
 
 ## 今日更新
 
-[2026-12-11 完整节点列表](https://lorenzazy7kenyon.github.io/free-nodes/free-singbox-node-2026-12-11.htm)
+[2026-12-12 完整节点列表](https://lorenzazy7kenyon.github.io/free-nodes/shadowrocket-node-2026-12-12.htm)
