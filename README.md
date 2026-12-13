@@ -1,4 +1,4 @@
-# Free Clash | 12月13日|免费Singbox节点/V2ray节点/Clash节点/SSR节点订阅分享 更新时间 2026-12-13 05:54:56
+# Free Clash | 12月13日|免费Singbox节点/V2ray节点/Clash节点/SSR节点订阅分享 更新时间 2026-12-13 20:55:21
 
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：[点击跳转](https://lorenzazy7kenyon.github.io)
 
