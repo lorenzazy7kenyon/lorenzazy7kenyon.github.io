@@ -1,0 +1,1755 @@
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: warning
+dns:
+  enable: true
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  fallback:
+  - https://1.1.1.1/dns-query
+proxies:
+- name: '@EXPRESSVPN_420'
+  type: hysteria2
+  server: 128.140.7.223
+  port: 30000
+  password: 71rv8razg7dylovi
+  sni: dash.mahdighofran.xyz
+  skip-cert-verify: false
+- name: 🩵+@Azarakhsh_Proxy+🩷
+  type: hysteria2
+  server: 179.61.132.96
+  port: 8443
+  password: KevinZakarian
+  sni: 179.61.132.96
+  skip-cert-verify: true
+- name: 'Telegram@vpnjey #2'
+  type: hysteria2
+  server: 179.61.138.145
+  port: 36264
+  password: vPNJEY
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+- name: 'Telegram@vpnjey #14'
+  type: hysteria2
+  server: 179.61.138.145
+  port: 36264
+  password: vpNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+- name: '@OutlineReleasedKey #2'
+  type: hysteria2
+  server: 31.56.184.37
+  port: 37447
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  sni: sin.wolfrzb.com
+  skip-cert-verify: false
+- name: '@OutlineReleasedKey #4'
+  type: hysteria2
+  server: 51.81.87.73
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: rs6.freeguard.org
+  skip-cert-verify: false
+- name: برای اتصال دائمی جوین شو🎐 Tele...
+  type: hysteria2
+  server: 91.211.27.231
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 | KOR
+  type: ss
+  server: 13.209.12.182
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: 🇨🇦CA-137.184.174.93-3839
+  type: ss
+  server: 137.184.174.93
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇬🇧[www.v2nodes.com] ss-GB-9184...
+  type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷BR-151.244.213.27-0045
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  type: ss
+  server: 152.233.20.235
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US_20|1.6MB/s
+  type: ss
+  server: 157.254.25.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷FR-172.99.189.142-0096
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-173.244.56.9-3817
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  type: ss
+  server: 178.93.212.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  type: ss
+  server: 178.93.212.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🏳[www.v2nodes.com] ss- #13'
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭CH-186.190.215.171-0060
+  type: ss
+  server: 186.190.215.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国3|@ripaojiedian
+  type: ss
+  server: 188.208.49.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-198.98.53.130-3820
+  type: ss
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+  udp: true
+- name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦ZA-217.217.207.18-0233
+  type: ss
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
+  type: ss
+  server: 23.166.88.147
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇬NG-31.57.98.9-1290
+  type: ss
+  server: 31.57.98.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
+  type: ss
+  server: 38.109.228.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  type: ss
+  server: 38.207.142.92
+  port: 3443
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  udp: true
+- name: 🇺🇸US-40.27.216.27-3783
+  type: ss
+  server: 40.27.216.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-40.27.216.81-3785
+  type: ss
+  server: 40.27.216.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 | DEU 12
+  type: ss
+  server: 47.245.173.254
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  udp: true
+- name: 🇩🇪DE-64.204.147.117-3796
+  type: ss
+  server: 64.204.147.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪DE-64.204.147.162-3814
+  type: ss
+  server: 64.204.147.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇩🇪 德国 | DEU #15'
+  type: ss
+  server: 64.204.147.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪DE-64.204.147.27-3815
+  type: ss
+  server: 64.204.147.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3+1'
+  type: ss
+  server: 64.204.147.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧GB-66.163.117.245-0106
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: 🇺🇸US-76.9.109.45-3780
+  type: ss
+  server: 76.9.109.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-76.9.109.9-3791
+  type: ss
+  server: 76.9.109.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇩🇪DE_1|1.5MB/s
+  type: ss
+  server: 8.211.31.20
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
+  type: ss
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14+1'
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇩🇪DE_4|2.3MB/s
+  type: ss
+  server: 82.153.62.145
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: '🏳[www.v2nodes.com] ss- #18'
+  type: ss
+  server: 82.38.31.216
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸ES-93.177.115.9-0085
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: github.com/freefq - 广东省江门市移动 8
+  type: ss
+  server: service.ouluyun9803.com
+  port: 20003
+  cipher: chacha20-ietf-poly1305
+  password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2
+  udp: true
+- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  type: trojan
+  server: 159.69.25.32
+  port: 2053
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  udp: true
+- name: 中国 001
+  type: trojan
+  network: tcp
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  skip-cert-verify: true
+  udp: true
+  sni: zhilegelian444.bpca2026.top
+- name: '🇭🇰 香港 | HKG #2'
+  type: vless
+  server: 103.238.227.211
+  port: 21004
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  servername: www.cloudflare.com
+  network: tcp
+  udp: true
+- name: 美国 004
+  type: vless
+  network: ws
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  servername: ip.sb
+  tls: false
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+  udp: true
+- name: 新加坡2|@ripaojiedian
+  type: vless
+  server: 107.149.188.183
+  port: 443
+  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+  tls: true
+  servername: www.17173.com
+  network: tcp
+  udp: true
+- name: 台湾|@ripaojiedian
+  type: vless
+  server: 130.94.36.68
+  port: 443
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  tls: true
+  servername: www.ubuntu.com
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国6|@ripaojiedian
+  type: vless
+  server: 137.175.6.35
+  port: 443
+  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
+  tls: true
+  servername: www.apple.com
+  network: tcp
+  udp: true
+- name: 瑞士 001
+  type: vless
+  network: grpc
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  udp: true
+- name: US_speednode_0183
+  type: vless
+  server: 140.174.60.5
+  port: 443
+  uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
+  tls: true
+  servername: www.cloudflare.com
+  network: tcp
+  udp: true
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  type: vless
+  server: 151.242.31.151
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  network: tcp
+  udp: true
+- name: 🇧🇷 巴西 | BRA+2
+  type: vless
+  server: 151.244.213.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  network: tcp
+  udp: true
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: ''
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+- name: 🇳🇱NL_3|2.4MB/s
+  type: vless
+  server: 164.37.224.249
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 80cb66x.nl13.h1clayd.click
+  network: tcp
+  udp: true
+- name: 美国1|@ripaojiedian
+  type: vless
+  server: 172.233.129.172
+  port: 443
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  tls: true
+  servername: itunes.apple.com
+  network: ws
+  udp: true
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host:
+      - itunes.apple.com
+- name: 美国 037
+  type: vless
+  network: ws
+  server: 172.64.150.17
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
+- name: 🇬🇧GB_1|1.8MB/s
+  type: vless
+  server: 177.202.94.2
+  port: 443
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  tls: true
+  servername: 1.1.1.1
+  network: tcp
+  udp: true
+- name: 🇺🇸US_21|1.8MB/s
+  type: vless
+  server: 185.116.173.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  network: tcp
+  udp: true
+- name: 香港2|@ripaojiedian
+  type: vless
+  server: 191.223.39.187
+  port: 443
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
+  tls: true
+  servername: www.17173.com
+  network: tcp
+  udp: true
+- name: 🇳🇱NL_3|1.8MB/s
+  type: vless
+  server: 196.240.4.34
+  port: 443
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  tls: true
+  servername: bc28780a.ferrin.uk
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 4
+  type: vless
+  server: 2.27.197.1
+  port: 443
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  tls: true
+  servername: 1.1.1.1
+  network: tcp
+  udp: true
+- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  type: vless
+  server: 212.2.39.52
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  network: tcp
+  udp: true
+- name: 🇭🇰 香港 | HKG 5
+  type: vless
+  server: 2kw6uan7e.szf-797q4z0thq1j-node.552213.xyz
+  port: 1105
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  tls: true
+  servername: makona.is
+  network: tcp
+  udp: true
+- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+  type: vless
+  server: 38.114.120.13
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA+2
+  type: vless
+  server: 45.43.206.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  network: tcp
+  udp: true
+- name: 🇫🇮FI_3|1.2MB/s
+  type: vless
+  server: 45.88.182.244
+  port: 443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  network: tcp
+  udp: true
+- name: 🇮🇪[www.v2nodes.com] vless-IE-1...
+  type: vless
+  server: 52.210.159.34
+  port: 443
+  uuid: 9dd9257b-60a9-4f6d-82e8-a24674aa1f86
+  tls: false
+  servername: ''
+  network: tcp
+  udp: true
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  type: vless
+  server: 64.204.147.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  network: tcp
+  udp: true
+- name: 🇯🇵 日本 | JPN 3
+  type: vless
+  server: 6qdbkyhke.szf-797q4z0thq1j-node.552213.xyz
+  port: 22105
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  tls: true
+  servername: makona.is
+  network: tcp
+  udp: true
+- name: 🇨🇭[www.v2nodes.com] vless-CH-1...
+  type: vless
+  server: 82.153.233.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  network: tcp
+  udp: true
+- name: '🇵🇱 波兰 | POL #2'
+  type: vless
+  server: 82.41.188.145
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  servername: 5852aax.pl7.fernpath.top
+  network: tcp
+  udp: true
+- name: 韩国|@ripaojiedian
+  type: vless
+  server: 89.19.49.175
+  port: 443
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  tls: true
+  servername: www.ubuntu.com
+  network: tcp
+  udp: true
+- name: 🇯🇵 日本 | JPN 2
+  type: vless
+  server: 96.62.214.20
+  port: 443
+  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
+  tls: true
+  servername: www.ubuntu.com
+  network: tcp
+  udp: true
+- name: 🇳🇱NL_5|3.3MB/s
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  tls: true
+  servername: bc28780a.ferrin.uk
+  network: tcp
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  type: vless
+  server: aws52-f20e.ir-learn.com
+  port: 443
+  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
+  tls: false
+  servername: ''
+  network: tcp
+  udp: true
+- name: 其他 012
+  type: vless
+  network: ws
+  server: ccy.colacloud.free.hr
+  port: 2095
+  uuid: cad177f1-8ec2-4fa1-acde-ef3560effef1
+  tls: false
+  udp: true
+  ws-opts:
+    headers:
+      Host: aurt.colacloud.free.hr
+    path: /xxxzzz
+- name: 🇺🇸US_23|1.3MB/s
+  type: vless
+  server: dl.code-academy.ir
+  port: 443
+  uuid: d8dae5bb-3e09-43d4-a04f-da224cb80486
+  tls: true
+  servername: dl.code-academy.ir
+  network: ws
+  udp: true
+  ws-opts:
+    path: /?ed=2048fp=chrome
+    headers:
+      Host:
+      - dl.code-academy.ir
+- name: 🇺🇸US_36|1.3MB/s
+  type: vless
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  network: ws
+  udp: true
+  ws-opts:
+    path: /wsfp=chrome
+    headers:
+      Host:
+      - guessable-turnpikes.cdn-content.com
+- name: 🇩🇪DE_7|3.1MB/s
+  type: vless
+  server: img.tworiverssoftware.com
+  port: 2082
+  uuid: ss-T-ELEGRAM-ID-@conf0088
+  tls: false
+  servername: ''
+  network: grpc
+  udp: true
+  grpc-opts:
+    grpc-service-name: clickqa.co.uk
+- name: 🇭🇰 香港 | HKG+4
+  type: vless
+  server: omegsd6je.szf-797q4z0thq1j-node.552213.xyz
+  port: 1105
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  tls: true
+  servername: makona.is
+  network: tcp
+  udp: true
+- name: 🇮🇩[www.v2nodes.com] vless-ID-1...
+  type: vless
+  server: quasarzone.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  network: ws
+  udp: true
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host:
+      - xx.jimobenpao.com
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  type: vless
+  server: specialforces.asia
+  port: 443
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  tls: true
+  servername: m.zoom.us
+  network: tcp
+  udp: true
+- name: 🇹🇷TR_1|1.9MB/s
+  type: vless
+  server: trn14.mobileemdad.top
+  port: 443
+  uuid: d8dae5bb-3e09-43d4-a04f-da224cb80486
+  tls: true
+  servername: delivery.mp.microsoft.com
+  network: tcp
+  udp: true
+- name: 美国 005
+  type: vless
+  network: ws
+  server: www.garmin.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  udp: true
+- name: 越南 001
+  type: vmess
+  network: ws
+  server: 103.232.54.160
+  port: 80
+  uuid: d95cded2-816a-4b5d-bb21-6180bd6d4d3a
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: dl.kgvn.garenanow.com
+    path: /zenpn.com
+  udp: true
+- name: 美国 104
+  type: vmess
+  network: ws
+  server: 104.21.31.183
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: octavi.cfd
+    path: linkvws
+  udp: true
+- name: github.com/freefq - 美国CloudFlare公司CDN节点 9
+  type: vmess
+  server: 104.21.82.183
+  port: 8880
+  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  servername: ''
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host:
+      - server26.beheshtbaneh.com
+- name: 美国 084
+  type: vmess
+  network: ws
+  server: 107.148.86.150
+  port: 40000
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.24603527.xyz
+    path: /path/1704188270531
+  udp: true
+- name: 其他 001
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 80
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 其他 006
+  type: vmess
+  network: tcp
+  server: 127.0.0.53
+  port: 85
+  uuid: 88888888-8888-8888-8888-888888888888
+  tls: false
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 美国 116
+  type: vmess
+  network: tcp
+  server: 129.146.46.181
+  port: 52408
+  uuid: a797ff7b-8161-40a6-d577-1b2c213b3885
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 美国 073
+  type: vmess
+  network: ws
+  server: 137.175.4.43
+  port: 30000
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.83008320.xyz
+    path: /path/1704276466760
+  udp: true
+- name: 美国 052
+  type: vmess
+  network: ws
+  server: 137.175.49.221
+  port: 50000
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.36443410.xyz
+    path: /path/1704363182493
+  udp: true
+- name: 澳大利亚 003
+  type: vmess
+  network: tcp
+  server: 140.83.63.38
+  port: 24445
+  uuid: 94c5ef37-4d82-49f9-c624-f01259374a17
+  skip-cert-verify: true
+  alterId: 64
+  cipher: auto
+  udp: true
+- name: 加拿大 008
+  type: vmess
+  network: ws
+  server: 142.171.215.52
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.69062911.xyz
+    path: /path/1704188270531
+  udp: true
+- name: 加拿大 002
+  type: vmess
+  network: ws
+  server: 142.171.79.10
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.32410592.xyz
+    path: /path/1704276466760
+  udp: true
+- name: 美国 057
+  type: vmess
+  network: ws
+  server: 142.4.104.104
+  port: 30000
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.64102475.xyz
+    path: /path/1704363182493
+  udp: true
+- name: 美国 067
+  type: vmess
+  network: ws
+  server: 142.4.116.177
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.96128725.xyz
+    path: /path/1703493333049
+  udp: true
+- name: 美国 062
+  type: vmess
+  network: ws
+  server: 142.4.96.5
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.37511588.xyz
+    path: /path/1704363182493
+  udp: true
+- name: 瑞典 003
+  type: vmess
+  network: ws
+  server: 148.135.9.156
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.30121911.xyz
+    path: /path/1704363182493
+  udp: true
+- name: 伊朗 004
+  type: vmess
+  network: tcp
+  server: 151.242.31.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 伊朗 002
+  type: vmess
+  network: tcp
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: '🇧🇷 巴西 | BRA #7'
+  type: vmess
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: ''
+  udp: true
+- name: 中国 003
+  type: vmess
+  network: tcp
+  server: 154.90.39.63
+  port: 45343
+  uuid: 08aa8499-d616-4ff1-d6ab-ce0c522824aa
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇯🇵JP-168.110.63.247-3856
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  servername: ''
+  udp: true
+  ws-opts:
+    path: /vless
+    headers: {}
+- name: 美国 100
+  type: vmess
+  network: ws
+  server: 172.67.179.37
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: octavi.cfd
+    path: linkvws
+  udp: true
+- name: 美国 098
+  type: vmess
+  network: ws
+  server: 172.67.207.114
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: ophelia.mom
+    path: linkvws
+  udp: true
+- name: 吉尔吉斯斯坦 001
+  type: vmess
+  network: ws
+  server: 185.48.136.150
+  port: 443
+  uuid: 14bb927f-a4ec-4de7-90fb-388c1f69dbc1
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: sazgar22.zapto.org
+    path: /
+  udp: true
+- name: 巴西 006
+  type: vmess
+  network: ws
+  server: 188.114.97.1
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: odelia.autos
+    path: linkvws
+  udp: true
+- name: 巴西 010
+  type: vmess
+  network: ws
+  server: 188.114.99.0
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: ophelia.mom
+    path: linkvws
+  udp: true
+- name: 美国 069
+  type: vmess
+  network: ws
+  server: 192.74.249.6
+  port: 30000
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.37790958.xyz
+    path: /path/1703755625558
+  udp: true
+- name: 美国 054
+  type: vmess
+  network: ws
+  server: 198.2.204.51
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.44337922.xyz
+    path: /path/1704095122778
+  udp: true
+- name: 新西兰 001
+  type: vmess
+  network: tcp
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  tls: true
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 哈萨克斯坦 001
+  type: vmess
+  network: ws
+  server: 217.76.64.195
+  port: 443
+  uuid: 4abdf58e-0516-468d-9571-fe25cb4897ef
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: skuone.serveminecraft.net
+    path: /
+  udp: true
+- name: 罗马尼亚 001
+  type: vmess
+  network: ws
+  server: 37.120.236.251
+  port: 443
+  uuid: ed162daa-ee20-44ed-830f-b522c501387a
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.42088326.xyz
+    path: /path/143013092425
+  udp: true
+- name: 美国 055
+  type: vmess
+  network: ws
+  server: 38.63.17.164
+  port: 30000
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.84206290.xyz
+    path: /path/1704095122778
+  udp: true
+- name: 澳大利亚 004
+  type: vmess
+  network: ws
+  server: 43.201.253.222
+  port: 26540
+  uuid: c841c903-7657-41f7-bf55-b41dd9456179
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 43.201.253.222
+    path: /c841c903-7657-41f7-bf55-b41dd9456179
+  udp: true
+- name: 荷兰 002
+  type: vmess
+  network: ws
+  server: 46.182.107.72
+  port: 30000
+  uuid: 375e70f0-5d46-476f-8d69-0fb35c5548a9
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.11302851.xyz
+    path: /path/1704276466760
+  udp: true
+- name: 美国 015
+  type: vmess
+  network: tcp
+  server: 64.204.147.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  delay: 2240
+  udp: true
+- name: 美国 064
+  type: vmess
+  network: ws
+  server: 64.32.8.216
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  skip-cert-verify: true
+  tls: true
+  alterId: 64
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.58116899.xyz
+    path: /path/1704188270531
+  udp: true
+- name: 🇸🇬 新加坡|@ripaojiedian 2
+  type: vmess
+  server: 91.124.168.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  udp: true
+- name: 乌克兰 002
+  type: vmess
+  network: ws
+  server: 95.164.69.27
+  port: 80
+  uuid: cd4a6d0d-4b26-4ee1-8a42-c2878b5c3b2a
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: internet.life.com.by
+    path: /vmess
+  udp: true
+- name: 美国 025
+  type: vmess
+  network: ws
+  server: cg1c01.waimaojd.com
+  port: 443
+  uuid: be8e3136-b874-4085-bd23-ec3699300490
+  servername: cg1c01.waimaojd.com
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: cg1c01.waimaojd.com
+    path: /api/v1/graphql
+  udp: true
+- name: 其他 025
+  type: vmess
+  network: ws
+  server: edeen.makeup
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: edeen.makeup
+    path: linkvws
+  udp: true
+- name: 其他 031
+  type: vmess
+  network: ws
+  server: hms02opi.fxiaomi.sbs
+  port: 443
+  uuid: 6c168fcc-2231-4f3b-8c1e-f6391692df4a
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: hms02.fxiaomi.sbs
+    path: /link
+  udp: true
+- name: 美国 019
+  type: vmess
+  network: ws
+  server: jp2.1vpn.sbs
+  port: 80
+  uuid: df4a2a93-6717-4f90-9856-36d7a44639cc
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: jp2.1vpn.sbs
+    path: /kiulujunuqs
+- name: 其他 024
+  type: vmess
+  network: ws
+  server: oliv.beauty
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: oliv.beauty
+    path: linkvws
+  udp: true
+- name: 美国 017
+  type: vmess
+  network: ws
+  server: shhh001.oraclenat.cc
+  port: 23451
+  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: shhh001.oraclenat.cc
+    path: /
+- name: 美国 034
+  type: vmess
+  network: ws
+  server: uk.vpn.guardxvpn.com
+  port: 22000
+  uuid: 03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: uk.vpn.guardxvpn.com
+    path: /vynox-uk-vmess-76d7de1b
+  udp: true
+- name: 其他 011
+  type: vmess
+  network: ws
+  server: westsg2-ddns.oraclenat.cc
+  port: 23452
+  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: westsg2-ddns.oraclenat.cc
+    path: /
+proxy-groups:
+- name: 自动选择
+  type: url-test
+  proxies:
+  - '@EXPRESSVPN_420'
+  - 🩵+@Azarakhsh_Proxy+🩷
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #14'
+  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey #4'
+  - برای اتصال دائمی جوین شو🎐 Tele...
+  - 🇰🇷 韩国 | KOR
+  - 🇨🇦CA-137.184.174.93-3839
+  - 🇬🇧[www.v2nodes.com] ss-GB-9184...
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 🇧🇷BR-151.244.213.27-0045
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  - 🇺🇸US_20|1.6MB/s
+  - 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - 🇫🇷FR-172.99.189.142-0096
+  - 🇺🇸US-173.244.56.9-3817
+  - 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇨🇭CH-186.190.215.171-0060
+  - 美国3|@ripaojiedian
+  - 🇺🇸US-198.98.53.130-3820
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  - 🇿🇦ZA-217.217.207.18-0233
+  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
+  - 🇳🇬NG-31.57.98.9-1290
+  - '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
+  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - 🇺🇸US-40.27.216.27-3783
+  - 🇺🇸US-40.27.216.81-3785
+  - 🇩🇪 德国 | DEU 12
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  - 🇩🇪DE-64.204.147.117-3796
+  - 🇩🇪DE-64.204.147.162-3814
+  - '🇩🇪 德国 | DEU #15'
+  - 🇩🇪DE-64.204.147.27-3815
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3+1'
+  - 🇬🇧GB-66.163.117.245-0106
+  - 🇺🇸US-76.9.109.45-3780
+  - 🇺🇸US-76.9.109.9-3791
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  - 🇩🇪DE_1|1.5MB/s
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14+1'
+  - 🇩🇪DE_4|2.3MB/s
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - '🏳[www.v2nodes.com] ss- #18'
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  - 🇪🇸ES-93.177.115.9-0085
+  - github.com/freefq - 广东省江门市移动 8
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - 中国 001
+  - '🇭🇰 香港 | HKG #2'
+  - 美国 004
+  - 新加坡2|@ripaojiedian
+  - 台湾|@ripaojiedian
+  - 🇺🇸 美国6|@ripaojiedian
+  - 瑞士 001
+  - US_speednode_0183
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  - 🇧🇷 巴西 | BRA+2
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇳🇱NL_3|2.4MB/s
+  - 美国1|@ripaojiedian
+  - 美国 037
+  - 🇬🇧GB_1|1.8MB/s
+  - 🇺🇸US_21|1.8MB/s
+  - 香港2|@ripaojiedian
+  - 🇳🇱NL_3|1.8MB/s
+  - 🇺🇸 美国 | USA 4
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 🇭🇰 香港 | HKG 5
+  - '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+  - 🇺🇸 美国 | USA+2
+  - 🇫🇮FI_3|1.2MB/s
+  - 🇮🇪[www.v2nodes.com] vless-IE-1...
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - 🇯🇵 日本 | JPN 3
+  - 🇨🇭[www.v2nodes.com] vless-CH-1...
+  - '🇵🇱 波兰 | POL #2'
+  - 韩国|@ripaojiedian
+  - 🇯🇵 日本 | JPN 2
+  - 🇳🇱NL_5|3.3MB/s
+  - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  - 其他 012
+  - 🇺🇸US_23|1.3MB/s
+  - 🇺🇸US_36|1.3MB/s
+  - 🇩🇪DE_7|3.1MB/s
+  - 🇭🇰 香港 | HKG+4
+  - 🇮🇩[www.v2nodes.com] vless-ID-1...
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  - 🇹🇷TR_1|1.9MB/s
+  - 美国 005
+  - 越南 001
+  - 美国 104
+  - github.com/freefq - 美国CloudFlare公司CDN节点 9
+  - 美国 084
+  - 其他 001
+  - 其他 006
+  - 美国 116
+  - 美国 073
+  - 美国 052
+  - 澳大利亚 003
+  - 加拿大 008
+  - 加拿大 002
+  - 美国 057
+  - 美国 067
+  - 美国 062
+  - 瑞典 003
+  - 伊朗 004
+  - 伊朗 002
+  - '🇧🇷 巴西 | BRA #7'
+  - 中国 003
+  - 🇯🇵JP-168.110.63.247-3856
+  - 美国 100
+  - 美国 098
+  - 吉尔吉斯斯坦 001
+  - 巴西 006
+  - 巴西 010
+  - 美国 069
+  - 美国 054
+  - 新西兰 001
+  - 哈萨克斯坦 001
+  - 罗马尼亚 001
+  - 美国 055
+  - 澳大利亚 004
+  - 荷兰 002
+  - 美国 015
+  - 美国 064
+  - 🇸🇬 新加坡|@ripaojiedian 2
+  - 乌克兰 002
+  - 美国 025
+  - 其他 025
+  - 其他 031
+  - 美国 019
+  - 其他 024
+  - 美国 017
+  - 美国 034
+  - 其他 011
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 手动选择
+  type: select
+  proxies:
+  - 自动选择
+  - '@EXPRESSVPN_420'
+  - 🩵+@Azarakhsh_Proxy+🩷
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #14'
+  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey #4'
+  - برای اتصال دائمی جوین شو🎐 Tele...
+  - 🇰🇷 韩国 | KOR
+  - 🇨🇦CA-137.184.174.93-3839
+  - 🇬🇧[www.v2nodes.com] ss-GB-9184...
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 🇧🇷BR-151.244.213.27-0045
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  - 🇺🇸US_20|1.6MB/s
+  - 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - 🇫🇷FR-172.99.189.142-0096
+  - 🇺🇸US-173.244.56.9-3817
+  - 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇨🇭CH-186.190.215.171-0060
+  - 美国3|@ripaojiedian
+  - 🇺🇸US-198.98.53.130-3820
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  - 🇿🇦ZA-217.217.207.18-0233
+  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
+  - 🇳🇬NG-31.57.98.9-1290
+  - '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
+  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - 🇺🇸US-40.27.216.27-3783
+  - 🇺🇸US-40.27.216.81-3785
+  - 🇩🇪 德国 | DEU 12
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  - 🇩🇪DE-64.204.147.117-3796
+  - 🇩🇪DE-64.204.147.162-3814
+  - '🇩🇪 德国 | DEU #15'
+  - 🇩🇪DE-64.204.147.27-3815
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3+1'
+  - 🇬🇧GB-66.163.117.245-0106
+  - 🇺🇸US-76.9.109.45-3780
+  - 🇺🇸US-76.9.109.9-3791
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  - 🇩🇪DE_1|1.5MB/s
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14+1'
+  - 🇩🇪DE_4|2.3MB/s
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - '🏳[www.v2nodes.com] ss- #18'
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  - 🇪🇸ES-93.177.115.9-0085
+  - github.com/freefq - 广东省江门市移动 8
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - 中国 001
+  - '🇭🇰 香港 | HKG #2'
+  - 美国 004
+  - 新加坡2|@ripaojiedian
+  - 台湾|@ripaojiedian
+  - 🇺🇸 美国6|@ripaojiedian
+  - 瑞士 001
+  - US_speednode_0183
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  - 🇧🇷 巴西 | BRA+2
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇳🇱NL_3|2.4MB/s
+  - 美国1|@ripaojiedian
+  - 美国 037
+  - 🇬🇧GB_1|1.8MB/s
+  - 🇺🇸US_21|1.8MB/s
+  - 香港2|@ripaojiedian
+  - 🇳🇱NL_3|1.8MB/s
+  - 🇺🇸 美国 | USA 4
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 🇭🇰 香港 | HKG 5
+  - '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+  - 🇺🇸 美国 | USA+2
+  - 🇫🇮FI_3|1.2MB/s
+  - 🇮🇪[www.v2nodes.com] vless-IE-1...
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - 🇯🇵 日本 | JPN 3
+  - 🇨🇭[www.v2nodes.com] vless-CH-1...
+  - '🇵🇱 波兰 | POL #2'
+  - 韩国|@ripaojiedian
+  - 🇯🇵 日本 | JPN 2
+  - 🇳🇱NL_5|3.3MB/s
+  - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  - 其他 012
+  - 🇺🇸US_23|1.3MB/s
+  - 🇺🇸US_36|1.3MB/s
+  - 🇩🇪DE_7|3.1MB/s
+  - 🇭🇰 香港 | HKG+4
+  - 🇮🇩[www.v2nodes.com] vless-ID-1...
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  - 🇹🇷TR_1|1.9MB/s
+  - 美国 005
+  - 越南 001
+  - 美国 104
+  - github.com/freefq - 美国CloudFlare公司CDN节点 9
+  - 美国 084
+  - 其他 001
+  - 其他 006
+  - 美国 116
+  - 美国 073
+  - 美国 052
+  - 澳大利亚 003
+  - 加拿大 008
+  - 加拿大 002
+  - 美国 057
+  - 美国 067
+  - 美国 062
+  - 瑞典 003
+  - 伊朗 004
+  - 伊朗 002
+  - '🇧🇷 巴西 | BRA #7'
+  - 中国 003
+  - 🇯🇵JP-168.110.63.247-3856
+  - 美国 100
+  - 美国 098
+  - 吉尔吉斯斯坦 001
+  - 巴西 006
+  - 巴西 010
+  - 美国 069
+  - 美国 054
+  - 新西兰 001
+  - 哈萨克斯坦 001
+  - 罗马尼亚 001
+  - 美国 055
+  - 澳大利亚 004
+  - 荷兰 002
+  - 美国 015
+  - 美国 064
+  - 🇸🇬 新加坡|@ripaojiedian 2
+  - 乌克兰 002
+  - 美国 025
+  - 其他 025
+  - 其他 031
+  - 美国 019
+  - 其他 024
+  - 美国 017
+  - 美国 034
+  - 其他 011
+rules:
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,手动选择
